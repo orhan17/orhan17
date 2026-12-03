@@ -17,6 +17,24 @@ Senior Backend / Product Engineer working in **Go and PHP**, with LLM features i
 
 ---
 
+### Open source: packages for Laravel Go
+
+Author and maintainer of Go ports of popular Laravel packages for [Laravel Go](https://laravel.com/go). All of them are listed as ported in Tighten's [Laravel Go package port tracker](https://github.com/tighten/laravel-package-port). Each one has tests against real databases or services where it matters, CI with the race detector, and a list of its differences from the PHP original. Pull requests are welcome.
+
+| Package | Port of | What it does |
+|---|---|---|
+| [laravel-sanctum-go](https://github.com/orhan17/laravel-sanctum-go) | `laravel/sanctum` | Personal access tokens with abilities for API clients |
+| [laravel-tenancy-go](https://github.com/orhan17/laravel-tenancy-go) | `stancl/tenancy` | Multi-tenancy with separate databases, schemas or shared tables; the tenant travels in the context |
+| [laravel-telegram-go](https://github.com/orhan17/laravel-telegram-go) | `laravel-notification-channels/telegram` | Telegram notification channel; the bot token never reaches logs, traces or errors |
+| [laravel-firebase-go](https://github.com/orhan17/laravel-firebase-go) | `kreait/laravel-firebase` | FCM notification channel and Firebase ID token authentication |
+| [laravel-webpush-go](https://github.com/orhan17/laravel-webpush-go) | `laravel-notification-channels/webpush` | Web Push channel with aes128gcm encryption and VAPID on Go's standard library |
+| [laravel-auditing-go](https://github.com/orhan17/laravel-auditing-go) | `owen-it/laravel-auditing` | An audit trail of model changes |
+| [laravel-model-states-go](https://github.com/orhan17/laravel-model-states-go) | `spatie/laravel-model-states` | State machines with allowed transitions for models |
+| [laravel-google2fa-go](https://github.com/orhan17/laravel-google2fa-go) | `pragmarx/google2fa-laravel` | TOTP two-factor authentication with QR codes and recovery codes |
+| [laravel-impersonate-go](https://github.com/orhan17/laravel-impersonate-go) | `lab404/laravel-impersonate` | Log in as another user and switch back |
+
+---
+
 ### Stack
 
 - **Languages** - Go, PHP (5.x-8.x), TypeScript, Node.js, Python, SQL, Swift
