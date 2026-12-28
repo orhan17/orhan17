@@ -6,9 +6,10 @@
 <br>
 
 <p align="center">
+  <a href="https://t.me/ahmedovorxan"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"></a>
   <a href="https://www.linkedin.com/in/ahmedovorxan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
   <a href="#open-source-24-packages-for-laravel-go"><img alt="Laravel Go 24 packages" src="https://img.shields.io/badge/Laravel%20Go-24%20packages-00ADD8?style=for-the-badge&logo=go&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/ahmedovorxan"><img alt="Open to remote roles" src="https://img.shields.io/badge/Open%20to-remote%20roles-2DA44E?style=for-the-badge"></a>
+  <a href="https://t.me/ahmedovorxan"><img alt="Open to remote roles" src="https://img.shields.io/badge/Open%20to-remote%20roles-2DA44E?style=for-the-badge"></a>
 </p>
 
 I build high-load services and distributed systems in **Go and PHP**, with LLM features in production. 7+ years in. I care about correctness, resilience, and code that's easy to reason about.
@@ -147,4 +148,4 @@ They are listed in Tighten's [package port tracker](https://package-port.laravel
 
 ---
 
-*Hiring for a Go or PHP backend role, or want to talk architecture? Reach me on [LinkedIn](https://www.linkedin.com/in/ahmedovorxan).*
+*Hiring for a Go or PHP backend role, or want to talk architecture? Message me on [Telegram](https://t.me/ahmedovorxan) or [LinkedIn](https://www.linkedin.com/in/ahmedovorxan).*
