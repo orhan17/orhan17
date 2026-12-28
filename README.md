@@ -1,10 +1,19 @@
-# Hi, I'm Orhan Ahmadov
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img alt="Orhan Ahmadov, Senior Backend Engineer: Go, PHP, LLM in production" src="assets/header-light.svg" width="100%">
+</picture>
 
-Senior Backend / Product Engineer working in **Go and PHP**, with LLM features in production. 7+ years building high-load services, distributed systems and clean architectures. I care about correctness, resilience, and code that's easy to reason about.
+<br>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ahmedovorxan"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="#open-source-24-packages-for-laravel-go"><img alt="Laravel Go 24 packages" src="https://img.shields.io/badge/Laravel%20Go-24%20packages-00ADD8?style=for-the-badge&logo=go&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/ahmedovorxan"><img alt="Open to remote roles" src="https://img.shields.io/badge/Open%20to-remote%20roles-2DA44E?style=for-the-badge"></a>
+</p>
+
+I build high-load services and distributed systems in **Go and PHP**, with LLM features in production. 7+ years in. I care about correctness, resilience, and code that's easy to reason about.
 
 **AI-first:** I build with Claude Code every day. Agents connected to Linear, GitHub and Telegram handle task decomposition and pull-request review, while I keep code review and the production release gate.
-
-**Currently:** open to remote backend roles in Go or PHP.
 
 ---
 
@@ -21,13 +30,37 @@ Senior Backend / Product Engineer working in **Go and PHP**, with LLM features i
 
 I port popular Laravel packages to [Laravel Go](https://laravel.com/go), the Go version of the framework that came out in December 2026, and maintain them. Every package has tests with the race detector in CI, a weekly check against the newest framework release, and an honest list of its differences from the PHP original.
 
-Three to start with:
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**[laravel-idempotency-go](https://github.com/orhan17/laravel-idempotency-go)** - A repeat of a request, such as a retried payment, gets the first response, and the handler doesn't run again. The handler gets time to finish when its client disconnects, the lock is renewed while it runs, and setups that would break the protection, such as an outer database transaction, are refused with an explanation.
+### [Idempotency](https://github.com/orhan17/laravel-idempotency-go)
 
-**[laravel-tenancy-go](https://github.com/orhan17/laravel-tenancy-go)** - Multi-tenancy with a database, a PostgreSQL schema or shared tables for each tenant. The tenant travels in the context, and queries, cache keys, queued jobs and log lines follow it.
+[![CI](https://github.com/orhan17/laravel-idempotency-go/actions/workflows/ci.yml/badge.svg)](https://github.com/orhan17/laravel-idempotency-go/actions/workflows/ci.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/orhan17/laravel-idempotency-go.svg)](https://pkg.go.dev/github.com/orhan17/laravel-idempotency-go)
 
-**[laravel-rabbitmq-go](https://github.com/orhan17/laravel-rabbitmq-go)** - A RabbitMQ queue driver: a dispatch returns once the broker has confirmed the job, and delayed jobs and retries work without a plugin. It passes the framework's own driver tests on RabbitMQ 3.13 and 4.
+A retried payment gets the first response, and the handler doesn't run again. The lock is renewed while the handler runs, and it gets time to finish when its client disconnects. Setups that would break the protection are refused with an explanation.
+
+</td>
+<td width="33%" valign="top">
+
+### [Tenancy](https://github.com/orhan17/laravel-tenancy-go)
+
+[![CI](https://github.com/orhan17/laravel-tenancy-go/actions/workflows/ci.yml/badge.svg)](https://github.com/orhan17/laravel-tenancy-go/actions/workflows/ci.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/orhan17/laravel-tenancy-go.svg)](https://pkg.go.dev/github.com/orhan17/laravel-tenancy-go)
+
+A database, a PostgreSQL schema or shared tables for each tenant. The tenant travels in the context, and queries, cache keys, queued jobs and log lines follow it.
+
+</td>
+<td width="33%" valign="top">
+
+### [RabbitMQ](https://github.com/orhan17/laravel-rabbitmq-go)
+
+[![CI](https://github.com/orhan17/laravel-rabbitmq-go/actions/workflows/ci.yml/badge.svg)](https://github.com/orhan17/laravel-rabbitmq-go/actions/workflows/ci.yml) [![Go Reference](https://pkg.go.dev/badge/github.com/orhan17/laravel-rabbitmq-go.svg)](https://pkg.go.dev/github.com/orhan17/laravel-rabbitmq-go)
+
+A dispatch returns once the broker has confirmed the job. Delayed jobs and retries work without a plugin. It passes the framework's own driver tests on RabbitMQ 3.13 and 4.
+
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>The other 21 packages</b></summary>
@@ -48,6 +81,17 @@ They are listed in Tighten's [package port tracker](https://package-port.laravel
 
 ### Stack
 
+<p>
+<img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"> <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"> <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"> <img alt="Symfony" src="https://img.shields.io/badge/Symfony-000000?style=for-the-badge&logo=symfony&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<br>
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"> <img alt="Redis" src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white"> <img alt="ClickHouse" src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black"> <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white">
+<br>
+<img alt="Kafka" src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"> <img alt="RabbitMQ" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"> <img alt="NATS" src="https://img.shields.io/badge/NATS-27AAE1?style=for-the-badge&logo=natsdotio&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"> <img alt="Grafana" src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white">
+</p>
+
+<details>
+<summary><b>The full list</b></summary>
+
 - **Languages** - Go, PHP (5.x-8.x), TypeScript, Node.js, Python, SQL, Swift
 - **Go** - goroutines and channels, errgroup, context, Gorilla Mux / WebSocket, Fiber, GORM, Testify
 - **PHP** - Laravel (incl. Octane, Horizon, Sanctum, Livewire, Filament), Symfony, Yii2, Zend, Spiral, Hyperf
@@ -58,6 +102,8 @@ They are listed in Tighten's [package port tracker](https://package-port.laravel
 - **Infra** - Docker, Kubernetes, Nginx, Traefik, RoadRunner, Swoole, Ansible, AWS (S3, SQS, IAM), Linux
 - **CI/CD and quality** - GitLab CI/CD, GitHub Actions, Jenkins · PHPUnit, Codeception, Infection, PHPStan, Psalm, Rector, Deptrac
 - **Monitoring** - Prometheus, Grafana
+
+</details>
 
 ---
 
