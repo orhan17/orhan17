@@ -17,21 +17,32 @@ Senior Backend / Product Engineer working in **Go and PHP**, with LLM features i
 
 ---
 
-### Open source: packages for Laravel Go
+### Open source: 24 packages for Laravel Go
 
-Author and maintainer of Go ports of popular Laravel packages for [Laravel Go](https://laravel.com/go). All of them are listed as ported in Tighten's [Laravel Go package port tracker](https://github.com/tighten/laravel-package-port). Each one has tests against real databases or services where it matters, CI with the race detector, and a list of its differences from the PHP original. Pull requests are welcome.
+I port popular Laravel packages to [Laravel Go](https://laravel.com/go), the Go version of the framework that came out in December 2026, and maintain them. Every package has tests with the race detector in CI, a weekly check against the newest framework release, and an honest list of its differences from the PHP original.
 
-| Package | Port of | What it does |
-|---|---|---|
-| [laravel-sanctum-go](https://github.com/orhan17/laravel-sanctum-go) | `laravel/sanctum` | Personal access tokens with abilities for API clients |
-| [laravel-tenancy-go](https://github.com/orhan17/laravel-tenancy-go) | `stancl/tenancy` | Multi-tenancy with separate databases, schemas or shared tables; the tenant travels in the context |
-| [laravel-telegram-go](https://github.com/orhan17/laravel-telegram-go) | `laravel-notification-channels/telegram` | Telegram notification channel; the bot token never reaches logs, traces or errors |
-| [laravel-firebase-go](https://github.com/orhan17/laravel-firebase-go) | `kreait/laravel-firebase` | FCM notification channel and Firebase ID token authentication |
-| [laravel-webpush-go](https://github.com/orhan17/laravel-webpush-go) | `laravel-notification-channels/webpush` | Web Push channel with aes128gcm encryption and VAPID on Go's standard library |
-| [laravel-auditing-go](https://github.com/orhan17/laravel-auditing-go) | `owen-it/laravel-auditing` | An audit trail of model changes |
-| [laravel-model-states-go](https://github.com/orhan17/laravel-model-states-go) | `spatie/laravel-model-states` | State machines with allowed transitions for models |
-| [laravel-google2fa-go](https://github.com/orhan17/laravel-google2fa-go) | `pragmarx/google2fa-laravel` | TOTP two-factor authentication with QR codes and recovery codes |
-| [laravel-impersonate-go](https://github.com/orhan17/laravel-impersonate-go) | `lab404/laravel-impersonate` | Log in as another user and switch back |
+Three to start with:
+
+**[laravel-idempotency-go](https://github.com/orhan17/laravel-idempotency-go)** - A repeat of a request, such as a retried payment, gets the first response, and the handler doesn't run again. The handler gets time to finish when its client disconnects, the lock is renewed while it runs, and setups that would break the protection, such as an outer database transaction, are refused with an explanation.
+
+**[laravel-tenancy-go](https://github.com/orhan17/laravel-tenancy-go)** - Multi-tenancy with a database, a PostgreSQL schema or shared tables for each tenant. The tenant travels in the context, and queries, cache keys, queued jobs and log lines follow it.
+
+**[laravel-rabbitmq-go](https://github.com/orhan17/laravel-rabbitmq-go)** - A RabbitMQ queue driver: a dispatch returns once the broker has confirmed the job, and delayed jobs and retries work without a plugin. It passes the framework's own driver tests on RabbitMQ 3.13 and 4.
+
+<details>
+<summary><b>The other 21 packages</b></summary>
+
+| Area | Packages |
+|---|---|
+| Authentication | [sanctum](https://github.com/orhan17/laravel-sanctum-go) (tokens a PHP application accepts too), [google2fa](https://github.com/orhan17/laravel-google2fa-go), [impersonate](https://github.com/orhan17/laravel-impersonate-go) |
+| Models and data | [auditing](https://github.com/orhan17/laravel-auditing-go), [model-states](https://github.com/orhan17/laravel-model-states-go), [sortable](https://github.com/orhan17/laravel-sortable-go), [parental](https://github.com/orhan17/laravel-parental-go), [trend](https://github.com/orhan17/laravel-trend-go), [datatables](https://github.com/orhan17/laravel-datatables-go) |
+| Notifications and bots | [telegram](https://github.com/orhan17/laravel-telegram-go), [telegram-bot](https://github.com/orhan17/laravel-telegram-bot-go), [webpush](https://github.com/orhan17/laravel-webpush-go), [firebase](https://github.com/orhan17/laravel-firebase-go) |
+| Files and integrations | [fast-excel](https://github.com/orhan17/laravel-fast-excel-go), [google-sheets](https://github.com/orhan17/laravel-google-sheets-go), [imap](https://github.com/orhan17/laravel-imap-go), [prism](https://github.com/orhan17/laravel-prism-go) (LLM providers) |
+| Development and requests | [query-detector](https://github.com/orhan17/laravel-query-detector-go) (finds N+1 queries), [log-viewer](https://github.com/orhan17/laravel-log-viewer-go), [phone](https://github.com/orhan17/laravel-phone-go), [agent](https://github.com/orhan17/laravel-agent-go) |
+
+</details>
+
+They are listed in Tighten's [package port tracker](https://package-port.laravel.cloud). Pull requests are welcome.
 
 ---
 
